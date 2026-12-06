@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+<!-- Hand-knotted rug, Bhadohi: indigo lattice on madder with ivory and haldi details, soft pile -->
+<defs>
+<g id="x" fill="#d9a03a"><circle cy="-6" r="2.6"/><circle cy="6" r="2.6"/><circle cx="-6" r="2.6"/><circle cx="6" r="2.6"/><circle r="2" fill="#ecdfc5"/></g>
+<pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M-4-4L84 84M84-4L-4 84" stroke="#1b2858" stroke-width="9"/>
+<path d="M-4-4L84 84M84-4L-4 84" stroke="#ecdfc5" stroke-width="1.6" stroke-dasharray="3 5"/>
+<path d="M40 33L47 40L40 47L33 40Z" fill="#ecdfc5"/>
+<path d="M0-7L7 0L0 7L-7 0Z" fill="#ecdfc5"/><path d="M80-7L87 0L80 7L73 0Z" fill="#ecdfc5"/><path d="M0 73L7 80L0 87L-7 80Z" fill="#ecdfc5"/><path d="M80 73L87 80L80 87L73 80Z" fill="#ecdfc5"/>
+<use href="#x" x="40" y="0"/><use href="#x" x="40" y="80"/><use href="#x" x="0" y="40"/><use href="#x" x="80" y="40"/>
+</pattern>
+<filter id="pile"><feGaussianBlur stdDeviation=".9"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".95" numOctaves="3" seed="12" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.3 0 0 0 -.52"/></filter>
+<filter id="light" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .8 -.9 0 0 0 .4"/></filter>
+<filter id="mottle" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.2 0 0 0 -.56"/></filter>
+</defs>
+<rect width="480" height="480" fill="#8c2c23"/>
+<rect width="480" height="480" fill="url(#p)" filter="url(#pile)"/>
+<rect width="480" height="480" filter="url(#mottle)"/>
+<rect width="480" height="480" filter="url(#grain)"/>
+<rect width="480" height="480" filter="url(#light)"/>
+</svg>

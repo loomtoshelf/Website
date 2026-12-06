@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+<!-- Flat-woven dhurrie, Panipat: bands of madder, indigo and haldi with zigzags and stepped diamonds -->
+<defs>
+<pattern id="d" width="48" height="240" patternUnits="userSpaceOnUse">
+<rect width="48" height="28" fill="#a3392a"/>
+<rect y="28" width="48" height="6" fill="#efe4cc"/>
+<rect y="34" width="48" height="52" fill="#1e2c60"/>
+<path d="M0 74L12 46L24 74L36 46L48 74" fill="none" stroke="#efe4cc" stroke-width="7" stroke-linejoin="miter"/>
+<rect y="86" width="48" height="6" fill="#d6982b"/>
+<rect y="92" width="48" height="58" fill="#efe4cc"/>
+<path d="M24 105L40 121L24 137L8 121Z" fill="#a3392a"/>
+<path d="M24 114L31 121L24 128L17 121Z" fill="#1e2c60"/>
+<path d="M0 105L8 113V129L0 137Z" fill="#d6982b"/><path d="M48 105L40 113V129L48 137Z" fill="#d6982b"/>
+<rect y="150" width="48" height="6" fill="#d6982b"/>
+<rect y="156" width="48" height="50" fill="#2b2827"/>
+<g fill="#efe4cc"><rect x="6" y="172" width="12" height="6"/><rect x="30" y="184" width="12" height="6"/></g>
+<rect y="206" width="48" height="6" fill="#efe4cc"/>
+<rect y="212" width="48" height="28" fill="#a3392a"/>
+<path d="M0 226H48" stroke="#d6982b" stroke-width="2" stroke-dasharray="6 6"/>
+</pattern>
+<pattern id="rib" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#000" stroke-opacity=".12"/><path d="M0 2.5H4" stroke="#fff" stroke-opacity=".06"/></pattern>
+<filter id="soft"><feGaussianBlur stdDeviation=".5"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0 0 0 -.34"/></filter>
+<filter id="mottle" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".01 .004" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.2 0 0 0 -.56"/></filter>
+</defs>
+<rect width="480" height="480" fill="url(#d)" filter="url(#soft)"/>
+<rect width="480" height="480" fill="url(#rib)"/>
+<rect width="480" height="480" filter="url(#mottle)"/>
+<rect width="480" height="480" filter="url(#grain)"/>
+</svg>

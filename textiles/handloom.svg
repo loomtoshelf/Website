@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+<!-- Handloom, Kannur: undyed slub cotton with a gold and madder border -->
+<defs>
+<pattern id="weave" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#000" stroke-opacity=".06"/><path d="M.5 0V3" stroke="#fff" stroke-opacity=".1"/></pattern>
+<filter id="slub" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .45" numOctaves="2" seed="31"/><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .18 1.4 0 0 0 -.62"/></filter>
+<filter id="slub2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".015 .5" numOctaves="2" seed="44"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 .96 -1.3 0 0 0 .58"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0 0 0 -.37"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation=".5"/></filter>
+</defs>
+<rect width="480" height="480" fill="#eee4cd"/>
+<g filter="url(#soft)">
+<rect y="356" width="480" height="4" fill="#c8963b"/>
+<rect y="366" width="480" height="30" fill="#c8963b"/>
+<rect y="372" width="480" height="2" fill="#e9c271" opacity=".7"/>
+<rect y="388" width="480" height="2" fill="#e9c271" opacity=".7"/>
+<rect y="402" width="480" height="4" fill="#c8963b"/>
+<rect y="412" width="480" height="2" fill="#8e2c22"/>
+</g>
+<rect width="480" height="480" fill="url(#weave)"/>
+<rect width="480" height="480" filter="url(#slub)"/>
+<rect width="480" height="480" filter="url(#slub2)"/>
+<rect width="480" height="480" filter="url(#grain)"/>
+</svg>

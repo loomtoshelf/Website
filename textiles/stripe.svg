@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+<!-- Striped kitchen linen, Karur: indigo and haldi warp stripes on white cotton -->
+<defs>
+<pattern id="s" width="120" height="8" patternUnits="userSpaceOnUse">
+<rect width="120" height="8" fill="#f6f2e8"/>
+<rect width="16" height="8" fill="#223170"/>
+<rect x="22" width="3" height="8" fill="#223170"/>
+<rect x="30" width="3" height="8" fill="#223170"/>
+<rect x="56" width="7" height="8" fill="#d99c2d"/>
+<rect x="88" width="2" height="8" fill="#223170"/>
+<rect x="94" width="2" height="8" fill="#223170"/>
+</pattern>
+<pattern id="weave" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 .5H3" stroke="#000" stroke-opacity=".08"/><path d="M.5 0V3" stroke="#fff" stroke-opacity=".12"/></pattern>
+<filter id="soft"><feGaussianBlur stdDeviation=".35"/></filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="8" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .7 0 0 0 -.3"/></filter>
+<filter id="slub" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".02 .5" numOctaves="2" seed="15"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.1 0 0 0 -.5"/></filter>
+</defs>
+<rect width="480" height="480" fill="url(#s)" filter="url(#soft)"/>
+<rect width="480" height="480" fill="url(#weave)"/>
+<rect width="480" height="480" filter="url(#slub)"/>
+<rect width="480" height="480" filter="url(#grain)"/>
+</svg>
